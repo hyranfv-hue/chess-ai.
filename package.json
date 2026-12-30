@@ -1,0 +1,14 @@
+
+{
+  "name": "chess-ai",
+  "version": "1.0.0",
+  "description": "Bot de análise de xadrez com Stockfish",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "chess.js": "^1.4.0"
+  }
+}
